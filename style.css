@@ -1,3 +1,31 @@
+:root {
+    --ivoire: #FCFAF7;
+    --champagne: #EFE4D9;
+    --rose-pale: #EAD5E0;
+    --rose-boise: #C08CA6;
+    --prune: #633B59;
+    --anthracite: #29232D;
+    --police-titre: 'Playfair Display', serif;
+    --police-texte: 'Montserrat', sans-serif;
+ 
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
 body {
-    background-color: #FCFAF7;
+    background-color: var(--ivoire);
+    font-family: var(--police-texte);
+    color: var(--anthracite);
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: var(--police-titre);
+    color: var(--prune);
 }
