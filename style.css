@@ -5,10 +5,11 @@
     --rose-boise: #C08CA6;
     --prune: #633B59;
     --anthracite: #29232D;
+    --white: #ffffff;
     --police-titre: 'Playfair Display', serif;
     --police-texte: 'Montserrat', sans-serif;
- 
 }
+
 
 * {
     box-sizing: border-box;
@@ -25,7 +26,266 @@ body {
     line-height: 1.7;
 }
 
+
 h1, h2, h3 {
     font-family: var(--police-titre);
     color: var(--prune);
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+
+ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+nav a {
+    text-decoration: none;
+    color: var(--anthracite);
+}
+
+
+.logo {
+    display: flex;
+     align-items: center;
+     gap: 8px;
+     font-family: var(--police-titre);
+     font-size: 32px;
+     color: var(--prune);
+}
+
+
+.barres {
+    display: flex;
+    align-items: flex-end;
+    gap: 4px;
+}
+
+.barre-1 {
+    width: 8px;
+    height: 12px;
+    background-color: var(--rose-pale);
+}
+
+
+.barre-2 {
+    width: 8px;
+    height: 22px;
+    background-color: var(--rose-boise);
+}
+
+.barre-3 {
+    width: 8px;
+    height: 32px;
+    background-color: var(--prune);
+}
+
+
+#accueil {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 40px;
+}
+
+
+.accueil-texte, .accueil-visuel {
+    flex: 1;
+}
+
+
+.accueil-visuel {
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.signature{
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--prune);
+    letter-spacing: 3px;
+    margin: 0 0 20px 0;
+}
+
+
+.nom {
+    font-family: var(--police-titre);
+    font-size: 42px;
+    color: var(--anthracite);
+    font-weight: 400;
+    margin: 0;
+}
+
+
+#accueil h1 {
+    font-size: 60px;
+    font-weight: 500;
+    color: var(--prune);
+    margin: 0;
+    line-height: 1.2;
+}
+
+
+.statut {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--anthracite);
+    margin: 0;
+    line-height: 1.7;
+}
+
+.bouton-principal {
+    background-color: var(--prune);
+    color: var(--white);
+    text-decoration: none;
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+
+.bouton-principal:hover {
+    background-color: var(--anthracite);
+    transform: translateY(-3px);
+    
+}
+
+
+.cercle-data {
+    display: flex;
+    width: 100%;
+    max-width: 400px;
+    aspect-ratio: 1 /1;
+    border-radius: 50%;
+    background-color: var(--champagne);
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+
+.graphique-barres {
+    display: flex;
+    align-items: flex-end;
+    gap: 6.80%; 
+    width: 51.5%;
+    height: 47.5%;
+}
+
+
+.data-barre-1, .data-barre-2,.data-barre-3, .data-barre-4, .data-barre-5 {
+    width: 14.56%;
+    border-radius: 3px;
+}
+
+.data-barre-1 {
+    height: 31.58%;
+    background-color: var(--rose-pale);
+}
+
+
+.data-barre-2 {
+    height: 52.63%;
+    background-color: var(--rose-boise);
+}
+
+.data-barre-3 {
+    height: 42.11%;
+    background-color: var(--rose-pale);
+}
+
+.data-barre-4 {
+    height: 78.95%;
+    background-color: var(--rose-boise);
+}
+
+
+.data-barre-5 {
+    height: 100%;
+    background-color: var(--prune);
+}
+
+
+.courbe-data {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+}
+
+
+@media (max-width: 768px) {
+    #accueil {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    .nom {
+        font-size: 28px;
+    }
+
+    #accueil h1 {
+        font-size: 40px;
+    }
+
+    #accueil h2 {
+        font-size: 20px;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .slogan {
+        font-size: 20px;
+    }
+}
+
+
+.slogan {
+    font-family: var(--police-titre);
+    font-size: 24px;
+    color: var(--prune);
+    font-style: italic;
+    text-align: center;
+    margin: 0 20px 40px;
+}
+
+
+.slogan::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 2px;
+    margin: 12px auto;
+    background-color: var(--rose-boise);
 }
